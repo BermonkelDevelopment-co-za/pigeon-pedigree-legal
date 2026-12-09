@@ -31,9 +31,9 @@
 <ul>
 <li><strong>Account:</strong> your email address, used to sign you in with a one-time code, and an account ID.</li>
 <li><strong>Profile:</strong> your first and last name, and optionally your loft name, cell number and loft address. These are printed on your pedigrees and kept on our server so they are available when you sign in.</li>
-<li><strong>Pedigree scans:</strong> when you scan a pedigree page, the photo is sent for text extraction. We keep the extracted pedigree details so an interrupted scan can be recovered. We do not keep the scanned photo on our server.</li>
+<li><strong>Pedigree scans:</strong> when you scan a pedigree page, the photo is sent for text extraction. We keep the extracted pedigree details so an interrupted scan can be recovered, and a record of how each scan was paid for (Pidgey Token) with the AI usage counts. We do not keep the scanned photo on our server.</li>
 <li><strong>PidgeyAI:</strong> when you use PidgeyAI, the pigeon photo you choose and the generated image are stored in private storage linked to your account.</li>
-<li><strong>Purchases:</strong> a record of your Google Play purchases (product, purchase token and subscription expiry) so we can add Pidgey Tokens and unlock Gallery Unlimited. Payment is handled entirely by Google Play. We never see your card or bank details.</li>
+<li><strong>Purchases:</strong> a record of your Google Play purchases (product, purchase token and subscription expiry) so we can add Pidgey Tokens and confirm your annual subscription or free trial. Payment is handled entirely by Google Play. We never see your card or bank details.</li>
 </ul>
 <p>We do not use advertising, analytics or tracking tools, we do not collect your location or contacts, and we do not sell your information.</p>
 </section>
@@ -43,9 +43,8 @@
 <p>We use these service providers only to run the app's features:</p>
 <ul>
 <li><strong>Supabase:</strong> sign-in, your profile, scan results, purchase records and PidgeyAI images.</li>
-<li><strong>Google (Gemini API):</strong> reads the text on pedigree pages you scan.</li>
-<li><strong>Black Forest Labs:</strong> generates PidgeyAI images from the photo you choose.</li>
-<li><strong>Google Play:</strong> processes payments for Pidgey Tokens and Gallery Unlimited.</li>
+<li><strong>OpenAI:</strong> reads the text on pedigree pages you scan and generates PidgeyAI images from the photo you choose.</li>
+<li><strong>Google Play:</strong> processes payments for Pidgey Tokens and the annual subscription.</li>
 </ul>
 <p>These providers may process information outside South Africa. They handle it under their own terms and privacy policies.</p>
 </section>
@@ -63,7 +62,7 @@
 <section class="card">
 <h2>Deleting your account and data</h2>
 <p>You can delete your account in the app under <strong>User Settings › Delete account</strong>. This permanently deletes your account, profile, scan results, PidgeyAI images, Pidgey Tokens, purchase records, and the pigeon records on that device.</p>
-<p>Deleting your account does not cancel a Gallery Unlimited subscription. Cancel it in Google Play › Payments &amp; subscriptions.</p>
+<p>Deleting your account does not cancel your annual subscription. Cancel it in Google Play › Payments &amp; subscriptions.</p>
 <a class="button" href="delete-account.html">How to delete your account</a>
 </section>
 
